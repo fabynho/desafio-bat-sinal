@@ -1,127 +1,235 @@
 <div align="center">
   <a href="#">
-      <img src="https://avatars.githubusercontent.com/u/6749606?v=4&size=64" width="100" height="100"/>
+    <img src="https://avatars.githubusercontent.com/u/6749606?v=4&size=64" width="100" height="100"/>
   </a>
-
- 
   <h1 align="center">🦇 Desafio Bat-Sinal</h1>
-  
-  
-
-
   <p align="center">
-    Aplicativo desenvolvido em React Native (Expo).
-    O app simula o acionamento do Bat-Sinal, exibindo inicialmente a logo e um botão.
-    Ao clicar no botão, abre-se um formulário para preenchimento de dados pessoais.
-
+    <strong>Projeto desenvolvido como parte do desafio da plataforma DIO.me</strong><br>
+    Interface mobile interativa para acionamento do famoso Bat-Sinal do Batman.<br>
+    Desenvolvido em React Native com Expo, oferece uma experiência responsiva e intuitiva<br>
+    para simular chamadas de emergência ao Cavaleiro das Trevas.
+  </p>
+  <p align="center">
+    <em>🎯 Objetivo: Criar uma interface mobile completa e funcional para o acionamento<br>
+    do Bat-Sinal, combinando design atrativo com funcionalidades práticas.</em>
   </p>
 </div>
+🎯 Sobre o Desafio
+Este projeto foi desenvolvido como parte de um desafio técnico da plataforma DIO.me, com o objetivo de criar uma interface mobile completa para acionamento do Bat-Sinal usando React Native.
+Proposta do Desafio
+Desenvolver um aplicativo mobile interativo e responsivo que simule o famoso sistema de chamada de emergência do Batman, combinando:
 
-## Pré-visualização
+Design atrativo inspirado no universo do Cavaleiro das Trevas
+Funcionalidades práticas para coleta de informações de emergência
+Experiência de usuário fluida e intuitiva
+Código bem estruturado seguindo boas práticas de desenvolvimento
+
+Resultado Alcançado
+✅ Interface mobile completa e funcional
+✅ Sistema de formulário com validações robustas
+✅ Design responsivo e tema personalizado
+✅ Arquitetura organizada e escalável
+✅ Experiência de usuário otimizada
+
+---
+
+## 📱 Capturas de Tela
 
 <div align="center">
-  <a href="#">
-      <img src="./assets/images/tela-1.png" width="200" alt="preview" />
-  </a>
-    <a href="#">
-      <img src="./assets/images/tela-2.png" width="200" alt="preview" />
-  </a>
+  <img src="./assets/images/tela-1.png" width="200" alt="Tela inicial com logo e botão" />
+  <img src="./assets/images/tela-2.png" width="200" alt="Formulário de cadastro" />
+
 </div>
 
-## 📱 Funcionalidades
-- Tela inicial
-    - [x] Exibe a logo do Bat-Sinal;
-    - [x] Possui um botão que abre o formulário;
+*Tela 1: Interface inicial com logo do Batman | Tela 2: Formulário de emergência*
 
-- Formulário
-    - [x] Campos para Nome, Telefone, Localização e Observações;
-    - [x] Validação de formulário (nome obrigatório, telefone formatado);
-    - [x] Botão para fechar o formulário e retornar à tela inicial;
+<div align="center">
+  <img src="./assets/images/Erro-validacao-1.png" width="200" alt="Erro na validação dos campos do formulario" />
+  <img src="./assets/images/validacao-suceeso.png" width="200" alt="Formulário Enviado com sucesso" />
+</div>
 
+*Formulário com mensagens de erro | Formulário Validado com sucesso*
 
-## Tecnologias
+---
 
-Este projeto foi desenvolvido com as seguintes tecnologias:
+## ✨ Funcionalidades
 
--   [React Native](https://reactnative.dev/)
--   [Expo](https://docs.expo.dev/)
+### 🏠 **Tela Inicial**
+- [x] Exibe a logo do Bat-Sinal
+- [x] Botão de acionamento que abre o formulário
+- [x] Interface responsiva e intuitiva
 
-## 🛠️ Decisões Técnicas
+### 📝 **Formulário de Emergência**
+- [x] Campos para Nome, Telefone, Localização e Observações
+- [x] Validação em tempo real (campos obrigatórios: Nome, Telefone, Localização e Observações)
+- [x] Máscara automática para telefone
+- [x] Botão para fechar formulário e retornar à tela inicial
+- [x] Mensagens de erro personalizadas e de sucesso
 
-- Gerenciamento de estado: useState para alternar entre a tela inicial e o formulário.
-- Organização do código:
-    - [x] components/ → Componentes reutilizáveis (Botão, Formulário, Mensagens de erro, etc).
-    - [x] helpers/ → Funções utilitárias (ex: máscara de telefone).
-    - [x] screens/ → Telas principais (ex: Home).
-    - [x] services/ → Lógica de validação e regras de negócio.
-    - [x] Estilização: StyleSheet nativo do React Native, separado em arquivos *.Styles.tsx para cada componente.
+---
 
-## 📐 Fluxo Técnico
+## 🚀 Tecnologias
 
-- Home.tsx
+Este projeto foi desenvolvido utilizando as seguintes tecnologias:
 
-    - [x] Exibe logo e botão (BatButton).
+- **[React Native](https://reactnative.dev/)** - Framework para desenvolvimento mobile
+- **[Expo](https://docs.expo.dev/)** - Plataforma para desenvolvimento React Native
+- **TypeScript** - Superset JavaScript com tipagem estática
+- **React Hooks** - Para gerenciamento de estado
 
-    - [x] Controla estado showForm → alterna entre logo+botão e formulário.
+---
 
-- BatForm
+## 🏗️ Arquitetura e Decisões Técnicas
 
-    - [x] Renderiza inputs controlados.
+### **Gerenciamento de Estado**
+- Utilização do `useState` para controle de exibição entre tela inicial e formulário
+- Estado local para dados do formulário e validações
 
-    - [x] Aplica validações vindas de services/formValidation.ts.
+### **Organização do Código**
+- **Componentização**: Componentes reutilizáveis e modulares
+- **Separação de responsabilidades**: Lógica, validação e apresentação separadas
+- **Tipagem**: TypeScript para maior segurança e manutenibilidade
 
-    - [x] Possui botão de fechamento (BatButtonCloseForm).
+### **Padrões de Desenvolvimento**
+- Clean Code com nomes descritivos
+- Funções puras para validações
+- Componentes funcionais com hooks
 
-- Helpers
+---
 
-    - [x] maskPhone.ts → aplica máscara de telefone.
+## 📂 Estrutura do Projeto
 
-    - Validações
+```
+desafio-bat-sinal/
+├── 📁 assets/                      # Recursos da aplicação
+├── 📁 node_modules/                # Dependências do projeto
+├── 📁 src/
+│   ├── 🧩 components/              # Componentes reutilizáveis
+│   │   ├── BatButton/              # Botão principal do Bat-Sinal
+│   │   │   ├── BatButton.tsx
+│   │   │   └── BatButtonStyles.tsx
+│   │   ├── BatButtonCloseForm/     # Botão para fechar formulário
+│   │   │   ├── BatButtonCloseForm.tsx
+│   │   │   └── BatButtonCloseFormStyles.tsx
+│   │   ├── BatForm/                # Formulário principal
+│   │   │   ├── BatForm.tsx
+│   │   │   └── BatFormStyles.tsx
+│   │   ├── ErrorMessage/           # Componente de mensagens de erro
+│   │   │   ├── ErrorMessage.tsx
+│   │   │   └── ErrorMessageStyles.tsx
+│   │   ├── Header/                 # Cabeçalho da aplicação
+│   │   │   ├── Header.tsx
+│   │   │   └── HeaderStyles.tsx
+│   │   └── TextMessage/            # Mensagens de texto
+│   │       ├── TextMessage.tsx
+│   │       └── TextMessageStyles.tsx
+│   ├── 🛠️ helpers/                  # Funções utilitárias
+│   │   └── maskPhone.ts            # Máscara para formatação de telefone
+│   ├── 📱 screens/                  # Telas da aplicação
+│   │   └── Home/                   # Tela principal
+│   │       ├── Home.tsx
+│   │       └── Styles.tsx
+│   └── 🔧 services/                 # Lógica de negócio e validações
+│       └── formValidation.ts       # Regras de validação do formulário
+├── 📄 .gitignore                   # Arquivos ignorados pelo Git
+├── 📄 app.json                     # Configurações do aplicativo
+├── 📄 App.tsx                      # Componente raiz da aplicação
+├── 📄 declarations.d.ts            # Declarações de tipos TypeScript
+├── 📄 index.ts                     # Arquivo de entrada
+└── 📄 package.json                 # Dependências e scripts
+```
 
-    - [x] Implementadas em formValidation.ts (ex: nome obrigatório, telefone válido).
+---
 
-## 📂 Estrutura de Pastas
+## 🎯 Fluxo da Aplicação
 
-src/
- ├── components/
- │   ├── BatButton/
- │   ├── BatButtonCloseForm/
- │   ├── BatForm/
- │   ├── ErrorMessage/
- │   ├── Header/
- │   └── TextMessage/
- ├── helpers/
- │   └── maskPhone.ts
- ├── screens/
- │   └── Home/
- └── services/
-     └── formValidation.ts
+### **1. Tela Inicial (Home.tsx)**
+- Renderiza logo do Batman e botão de acionamento
+- Controla estado `showForm` para alternar entre telas
+- Gerencia a transição entre componentes
 
+### **2. Formulário (BatForm)**
+- Renderiza inputs controlados com validação
+- Aplica máscaras de formatação em tempo real
+- Integra validações do `services/formValidation.ts`
+- Possui botão de fechamento para retorno
 
+### **3. Componentes Auxiliares**
 
-## Como construir
+- **BatButtonForm**: Botão específico para ações do formulário
+- **BatButtonCloseForm**: Botão para fechar o formulário
+- **ErrorMessage**: Componente para exibição de mensagens de erro
+- **Header**: Cabeçalho da aplicação
+- **TextMessage**: Componente para mensagens de texto
 
-Você precisará ter o [Node.js](https://nodejs.org) instalado no seu computador para construir este aplicativo.
+### **4. Validações e Helpers**
+- **formValidation.ts**: Implementa regras de negócio (campos obrigatórios: Nome, Telefone, Localização e Observações)
+- **maskPhone.ts**: Aplica formatação automática no campo telefone
+
+---
+
+## 🛠️ Como Executar
+
+### **Pré-requisitos**
+Certifique-se de ter instalado:
+- [Node.js](https://nodejs.org) (versão 16 ou superior)
+- [Expo CLI](https://docs.expo.dev/get-started/installation/)
+
+### **Instalação e Execução**
 
 ```bash
+# Clone o repositório
 git clone https://github.com/fabynho/desafio-bat-sinal.git
-$ cd desafio-bat-sinal
-$ npm install
-$ npm run start
+
+# Acesse a pasta do projeto
+cd desafio-bat-sinal
+
+# Instale as dependências
+npm install
+
+# Inicie o projeto
+npm run start
 ```
 
-## Uso
+### **Executando no Dispositivo**
+Após executar `npm run start`:
+1. Escaneie o QR Code com o app **Expo Go** (Android/iOS)
+2. Ou utilize um emulador Android/iOS
+3. O app será carregado automaticamente
 
-🔧  Execute o script
+---
 
-```bash
-$ npm run start
-```
+## 📋 Scripts Disponíveis
 
-Inicia o aplicativo em modo de desenvolvimento.<br/>
+- `npm run start` - Inicia o servidor de desenvolvimento
+- `npm run android` - Executa no emulador Android
+- `npm run ios` - Executa no simulador iOS
+- `npm run web` - Executa no navegador
 
-## Autor
+---
 
-| [<img src="https://avatars.githubusercontent.com/u/6749606?v=4&size=64"><br><sub>Fabio Santos</sub>](https://github.com/fabynho) |
-| :---------------------------------------------------------------------------------------------------------------------------------------: |
-|                                                                                   |
+
+
+## 👨‍💻 Autor
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/fabynho">
+        <img src="https://avatars.githubusercontent.com/u/6749606?v=4&size=64" width="100px;" alt="Fabio Santos"/>
+        <br />
+        <sub><b>Fabio Santos</b></sub>
+      </a>
+      <br />
+      <a href="https://github.com/fabynho" title="GitHub">💻</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+  <p>Feito com ❤️ e muito ☕</p>
+  
+  **[⬆ Voltar ao topo](#-desafio-bat-sinal)**
+</div>
