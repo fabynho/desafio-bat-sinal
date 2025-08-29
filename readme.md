@@ -104,8 +104,8 @@ src/
 Você precisará ter o [Node.js](https://nodejs.org) instalado no seu computador para construir este aplicativo.
 
 ```bash
-git clone https://github.com/fabynho/react-native-bat-pass-generator.git
-$ cd react-native-bat-pass-generator
+git clone https://github.com/fabynho/desafio-bat-sinal.git
+$ cd desafio-bat-sinal
 $ npm install
 $ npm run start
 ```
